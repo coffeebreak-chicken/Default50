@@ -1,0 +1,6278 @@
+(kicad_pcb
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(general
+		(thickness 1.6)
+		(legacy_teardrops no)
+	)
+	(paper "A3")
+	(layers
+		(0 "F.Cu" signal)
+		(2 "B.Cu" signal)
+		(9 "F.Adhes" user "F.Adhesive")
+		(11 "B.Adhes" user "B.Adhesive")
+		(13 "F.Paste" user)
+		(15 "B.Paste" user)
+		(5 "F.SilkS" user "F.Silkscreen")
+		(7 "B.SilkS" user "B.Silkscreen")
+		(1 "F.Mask" user)
+		(3 "B.Mask" user)
+		(17 "Dwgs.User" user "User.Drawings")
+		(19 "Cmts.User" user "User.Comments")
+		(21 "Eco1.User" user "User.Eco1")
+		(23 "Eco2.User" user "User.Eco2")
+		(25 "Edge.Cuts" user)
+		(27 "Margin" user)
+		(31 "F.CrtYd" user "F.Courtyard")
+		(29 "B.CrtYd" user "B.Courtyard")
+		(35 "F.Fab" user)
+		(33 "B.Fab" user)
+		(39 "User.1" user)
+		(41 "User.2" user)
+		(43 "User.3" user)
+		(45 "User.4" user)
+	)
+	(setup
+		(stackup
+			(layer "F.SilkS"
+				(type "Top Silk Screen")
+			)
+			(layer "F.Paste"
+				(type "Top Solder Paste")
+			)
+			(layer "F.Mask"
+				(type "Top Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "F.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "dielectric 1"
+				(type "core")
+				(thickness 1.51)
+				(material "FR4")
+				(epsilon_r 4.5)
+				(loss_tangent 0.02)
+			)
+			(layer "B.Cu"
+				(type "copper")
+				(thickness 0.035)
+			)
+			(layer "B.Mask"
+				(type "Bottom Solder Mask")
+				(thickness 0.01)
+			)
+			(layer "B.Paste"
+				(type "Bottom Solder Paste")
+			)
+			(layer "B.SilkS"
+				(type "Bottom Silk Screen")
+			)
+			(copper_finish "None")
+			(dielectric_constraints no)
+		)
+		(pad_to_mask_clearance 0)
+		(allow_soldermask_bridges_in_footprints no)
+		(tenting front back)
+		(pcbplotparams
+			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
+			(disableapertmacros no)
+			(usegerberextensions no)
+			(usegerberattributes yes)
+			(usegerberadvancedattributes yes)
+			(creategerberjobfile yes)
+			(dashed_line_dash_ratio 12.000000)
+			(dashed_line_gap_ratio 3.000000)
+			(svgprecision 4)
+			(plotframeref no)
+			(mode 1)
+			(useauxorigin no)
+			(hpglpennumber 1)
+			(hpglpenspeed 20)
+			(hpglpendiameter 15.000000)
+			(pdf_front_fp_property_popups yes)
+			(pdf_back_fp_property_popups yes)
+			(pdf_metadata yes)
+			(pdf_single_document no)
+			(dxfpolygonmode yes)
+			(dxfimperialunits yes)
+			(dxfusepcbnewfont yes)
+			(psnegative no)
+			(psa4output no)
+			(plot_black_and_white yes)
+			(sketchpadsonfab no)
+			(plotpadnumbers no)
+			(hidednponfab no)
+			(sketchdnponfab yes)
+			(crossoutdnponfab yes)
+			(subtractmaskfromsilk no)
+			(outputformat 1)
+			(mirror no)
+			(drillshape 0)
+			(scaleselection 1)
+			(outputdirectory "jlcpcb/新しいフォルダー/")
+		)
+	)
+	(net 0 "")
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "0643c0e0-1893-4e8c-8a4b-2f030d44417d")
+		(at 257.514592 145.13589)
+		(property "Reference" "SW23"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "05bc4601-b74d-47c2-9582-fa14ea78eea6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "65635eb5-ed94-4b6f-a660-2f5c364e9f10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "67a65956-eff4-473d-aaf4-c1762774db53")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5729d82-f42d-4a1f-b1a7-116a3b4e9055")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/1471f155-af2c-4dbc-bb45-46139048d963")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "4d5eef73-f821-40aa-a7de-ef02610c5eef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "209f0c11-1bd3-4f4f-aa10-dc4aa6952229")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "704b9f47-5327-4a36-8ebe-18e874de62b0")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3f1ca83f-30d6-40cc-ae48-cd37211fd3bd")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "cc797576-f864-4bad-a43a-a7ca60395588")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "0834c622-79fb-4e6a-8d14-091a23313e06")
+		(at 328.952092 126.08589)
+		(property "Reference" "SW13"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "d855bf50-9248-4534-9e7f-16ce453e443a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "74f8c226-75a8-4152-8a3f-fc5ab5d40c5e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1f5505bb-8396-451a-a7e5-98b49db22dc1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1075b9e-5de2-441b-b0bd-f8bd77ff0802")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7adf6236-150d-4358-b6fb-6c4f688d299c")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "8e2c535b-4b6b-4c76-9ff0-5bccdd875ad8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "6e65cfcb-cb61-42d4-80aa-7825622ee04a")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c5b67d07-4682-41bf-a164-b0b50e5e18c5")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "8a058b6e-f507-4c3f-8201-a32d21609343")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b6cc898b-3c5b-48d7-8397-05c019efa50f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "1085e947-f234-4054-964d-401533306ded")
+		(at 219.414592 145.13589)
+		(property "Reference" "SW21"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "cafb139c-b996-44c7-bbbb-b4eca85bd574")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "77d43ec0-a498-4926-b8e4-e5477caf6f4f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e81893c-286c-4e71-9820-55dfa11b3bd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0610369d-fa51-4f07-86f5-6267f6ac2a54")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/e343f9a3-b644-4406-9778-40995ecd0bcf")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "19a05686-6722-44cb-869f-f6b48fa67845")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "9e7683fa-f056-4d11-b6fa-bc967537328c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "4b5beea9-6e4c-4d90-b45d-bb0d5f9bfa35")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "5b3d30da-c6a3-4a1e-93e6-5f77d001cf20")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "1dad76b1-a80b-4420-8fb3-d2832af0373b")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "17ad99c3-47e6-4a19-9da0-cc68b0b1a7a9")
+		(at 214.652092 126.08589)
+		(property "Reference" "SW7"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "410fe8f8-a1e7-4154-9c41-76177bf1edbd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "1a3f8263-957f-4d1a-ab87-c64b69db25c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "60f97108-f08a-4477-8734-969899ae80b7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1671e107-4ef5-4917-83c9-d0cc490f20c1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7c5a872c-592b-48e1-b14a-e7cded5ffcc6")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "987678d8-2d0b-4337-8268-42d9787d8ca6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "8cd25ca9-c48c-45ed-8f48-999ddd020aa5")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "52480139-5c84-4d08-ba4b-8217659e8d9d")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "bc0bc2f5-4187-4b0e-99ec-6054ccc3ef69")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c77d0270-b958-4cc9-b6c4-931b75b42b63")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "1f41c341-30ac-48fe-8681-2648e7dfdfcf")
+		(at 271.802092 126.08589)
+		(property "Reference" "SW10"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "ba7e5866-4815-4478-8360-dc648fc98cc6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f449f3fc-1954-4045-98f2-f803e2b6bfd6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ddfd8f7-f65b-4e63-a741-d16cd5fa758a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "98539e6d-5c49-4137-9d9e-5d7c5963b749")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/0ca40767-b57a-4fcf-9b85-d82652ebb60c")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "8f26c06a-245d-4ba6-b451-76b7b5ef2692")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "ab09345e-0260-4671-bb21-fa9670c3ec54")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "9c2fa069-7772-4853-9480-2474063653cf")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "971d898a-aa62-490e-8a12-dd1476ef0ee1")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "99ccb7f0-6ce1-4dc5-b787-8b385712a996")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "1f80a814-305c-431f-b4e0-350423fa8edc")
+		(at 190.839592 164.18589)
+		(property "Reference" "SW32"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "4dacc4d3-a172-4906-b017-d2c59124fc92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "29a77050-3c7f-4332-8f41-1fc47840bb2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1fce04c-dfaf-4d84-8acd-4df78e330384")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0f5a636c-83c4-44e2-bae0-3c8c27d50249")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/3db33ace-93a7-4d73-a372-79cf30c43f52")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "278a2d67-41e1-41c9-ae87-c71232acb43a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "a84d82c6-0375-4055-9fee-28d5af76b6fe")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "58ca09d4-877a-4ef4-a26a-1799fcf18cf3")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "59a5127a-f6e3-4bfb-aea1-419803052b4e")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "2177ef6e-d8e4-479c-8d73-f099773af433")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "1fa2f3b8-553c-4cb6-8868-b47fe8a0a82a")
+		(at 305.139592 164.18589)
+		(property "Reference" "SW38"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "636252a1-0602-49da-bb94-01e15706a0ac")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "c78ddf0a-cbf8-4348-b33f-84123380ecab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9b99822f-3763-4011-9017-56f6040fb894")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0cfdb4f1-2956-4011-a8e5-e1e897a2a42b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/a19c35c3-1684-4849-97ce-a23e0c3bd44b")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "fb466e4e-dfd0-4294-92eb-feb20fe9fcd1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "2d857f22-29b3-440b-a18d-c35a5aa58fda")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "026b59b0-cad6-4564-bce2-9dece2c4fb31")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b53e38b5-f90d-4fac-a8dc-4b0419b7d518")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "f7966e28-e9b3-40a6-a07c-acb44470fcab")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "33cfab01-d957-4ee5-99df-f7269517855d")
+		(at 331.333092 183.23589)
+		(property "Reference" "SW49"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "80e62b58-3424-4894-ad58-f60dd41f1b81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "53084174-5e28-4abf-90b5-2f8d3fd9091f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7ee04be2-3a04-48d0-bd02-6df080c8d256")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f87e506e-d802-4a26-ae6e-0c0288f0f2d2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/b2ce1876-075e-4c21-8e5b-2a703a1bbc12")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "13220953-d1f4-49b9-8452-dd29282400d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b609e61c-4d51-4d1c-932a-39508f93ad87")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b20ea120-ba7d-45ca-96a4-92ea2c8358fe")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "eabfe9a7-ff37-4b37-9c7f-17e25aaef25a")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "358b9a35-8014-4f4c-8347-c9528a095485")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "3a102493-208f-461d-9ab7-701600747698")
+		(at 162.264592 145.13589)
+		(property "Reference" "SW18"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "0d007655-4536-4ec2-bc23-a39c4a281302")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "30fa29d5-c1dc-4821-b04f-93cfccb8783d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "898129d7-91ef-4ee3-ae23-c0da4e34e295")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "dd602777-758c-4629-87ac-9266b05f026f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/dd4a9c2a-cc07-4fdc-9bfb-b6deb697ccd7")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "71e64d22-e040-4103-82cc-7e3f9822f4f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "72ec8564-2989-4d58-92b9-6fc52f6bbf35")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "fc84487f-ed58-4a5f-9642-6beeaf8b9940")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "a9d65044-c473-471b-8633-0c3553ff8f9b")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "2a141427-66f0-4305-a32b-0e588b7c6272")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "3da523ee-1374-4771-bb8a-aee8560339d2")
+		(at 164.645592 183.23589)
+		(property "Reference" "SW43"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "e9e2a346-596b-48ec-8c56-ba371ade2985")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "04278c9f-54cc-4c14-8988-2b78406cb68c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07dec8ab-f657-44fc-84d4-bfbb7ee8fda5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "11f2d45e-fca9-4403-9fb4-c6ec0bdbfbbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/b55c898e-f051-4bd6-8d5d-f1cdcc2c3278")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "18253d05-a419-4d3a-a9e4-b5142d7381c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "6f220342-4f00-4849-ae53-56a9a2219cb9")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "a951ef13-6878-45a8-8c90-629f6e2ceb0c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b4e257e5-556a-4379-ab88-ccee7dc77471")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "37327b67-9b58-4a85-a84f-15c71defa5ef")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "43124ee8-fc4c-483d-80f2-8e866a99ebb8")
+		(at 238.464592 145.13589)
+		(property "Reference" "SW22"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "9f743a97-5c51-4cf8-869b-18c5bb4eaf64")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "68195ae3-031e-4793-9a04-9bba546f38b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fc200b36-f51c-4032-9b73-6fca5de0403e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "07b63d3e-c0cb-48a8-9b28-fca7e5c6d3a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/75a161f7-10cf-456e-b1d1-26afed63a23c")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "ec7545aa-65ff-42a4-a7a0-a82aa3abd144")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c8f400d6-a46d-494b-8832-11176733de7c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "01d0c8f0-7d97-4c06-a86e-fd6242947263")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "d2b24f72-5b85-43de-837d-6625f6226f4a")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "fbbc2a0d-e2e4-4c21-9337-db91361760e7")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "4eb727cf-ac49-47c8-9b51-f45717b89a7c")
+		(at 140.833092 183.23589)
+		(property "Reference" "SW42"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "9cfde4d8-4b33-4359-b7ef-6c3ed570c6e8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "467a76fe-ca52-4114-ac85-4bdcaee945fe")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b83680db-39f3-4dfd-a0dc-268a0f2761c8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8511426a-3dd1-4780-8bf8-c6d6912cdd88")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/9fc665ad-b4cf-4aaa-8d99-c9462011d3b7")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "6bc67f05-282f-4671-ba24-53018f2f2909")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "49c131c6-e57a-42dd-beda-2b8196208237")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "52175f1e-722c-4e29-b470-80404aaebd76")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "6b65ce69-84db-4a06-b3c8-820d7cc8d67a")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "9dc7a4c2-189b-4fe4-9625-d3c570a32e6d")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "51291732-cbf9-4bc6-831a-2268062ebfb4")
+		(at 181.314592 145.13589)
+		(property "Reference" "SW19"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "8968265b-7859-4a3e-a08d-88eb3b820f6d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "d1b46f87-1abf-4831-b920-8edfcb191412")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7da4a43-f1cc-47d1-9c81-067dab780b02")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fd5e0049-be57-47af-bd9c-29dac81bc300")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/1c6d0891-ea4e-4fc4-bbfc-eee3d5635de4")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "177a9ab0-d412-4835-8d38-38e330804220")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "cffb7d48-5ff4-44d2-80fc-2c05c55d6670")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "1f813b3e-d561-465e-b827-87a7ea577a10")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c0fe4426-511d-403f-8b77-49fb98c10c2a")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c52e495d-d85d-402c-adc0-a70045279e8a")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "52c0202e-e88f-411a-8a35-fbc387a034e3")
+		(at 124.164592 145.13589)
+		(property "Reference" "SW16"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "bcd2ac17-64f1-4c78-b438-702342cf96de")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "e4cd20f1-ed2a-40ba-aeb1-557569a55491")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "02d68d61-5c03-488b-bb8d-2fcf4533447e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3a614c85-e7e8-41fb-9e06-0ba5588fda7c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/0b83d0a5-8ee1-4f58-82c6-1cf3785be5da")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "9785dfdd-3769-4330-91f1-9abccf3e2503")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "776a2d92-bc09-4670-baa0-7bd290b0a0a4")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3a61093c-bece-4fc2-9b89-5c1bccedc7b1")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "f9890734-140f-4c1a-98f1-bc08777d5d73")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "92900ffa-0184-4706-967f-6139d32edad8")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "52d7842f-c50c-4267-a4f2-f4c8e5596f22")
+		(at 200.364592 145.13589)
+		(property "Reference" "SW20"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "9281e73b-1c36-41b3-8266-5807132158e1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "df9b6599-be60-4aad-98be-cba0d5a857ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ee865327-0d5f-40ed-af93-69ca0f9e7922")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ff8039b-12cc-45a0-a761-2094beef6758")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/afe2df8c-3cb0-404b-a4d7-33fd0d78da5c")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "dc1bfaad-31b9-4920-a46b-52f753277125")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "2c3258b9-74bb-421a-b4b1-f8233c2d0b4e")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "24914210-96bd-40a3-8696-3e263176daa2")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3b3fb74c-07b7-4096-bdb1-6b00703b24da")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "dfde2e89-b500-4d70-b142-c27b5a999db2")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "54c7390a-01a3-4789-9439-a1d9aae983e6")
+		(at 307.520592 183.23589)
+		(property "Reference" "SW48"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "5bdd0530-c208-438e-bc28-f42311d74170")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "2b2fe9c1-8066-4629-803e-a22ac5edde0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1a967a3-b107-4e40-90b0-b9e1bf243fbd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f50f911-7865-472a-92ce-252345d48525")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/eb585932-8d43-4d16-af03-a2a88970a46f")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "1e657ddb-2ace-47fc-bb3d-75062af49bab")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "fa62ccc8-34a8-4e5d-bbad-fb12d99b40c4")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "974d6dd8-fc3d-4115-99c7-593a9fc6bb6d")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "4bb804c9-2c40-42d1-944d-1eb112ec593d")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "cd0a8a3b-353f-4fe1-a0d5-9f3451bb9b23")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "5595e255-d58b-4b4a-8f29-06ab34854392")
+		(at 157.502092 126.08589)
+		(property "Reference" "SW4"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "a6c7efb5-43bb-4a04-8d8d-63d3876af55e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "ce528a65-0586-4138-9f23-038a29f1e6ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "79f84df0-35bd-461c-8dcc-fd40a578cece")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9a66437e-9791-425a-ae2e-8d611426b53d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c412a5b2-cbcc-4f87-9362-109332b77353")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "e2c58e8b-ca65-40c6-94f9-a04643dfd212")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "05f17524-009f-4123-8c39-9670326d3e04")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "bb5f500d-ff31-441d-ae57-d4a08c6d59db")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "28b10499-8e39-47e0-a507-8b89698c4d28")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c11311b4-3b91-4125-928f-bfa1be9e7353")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "5a50c2ff-4de3-4041-ab71-829f8d058ef3")
+		(at 138.452092 126.08589)
+		(property "Reference" "SW3"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "10ccb128-8e18-4ddc-8810-b14bdf0a7d41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "5ac0e40a-bd1a-4a30-aeab-4638690dd8fb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d558b40-a65e-4784-bcfd-9014e6dc0437")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4ec447e-1eb4-4e52-bc9f-3c377bf927bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/45a90a16-7390-41f3-ba6d-cc8e93897c27")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "e0042a8d-a4aa-412c-b24a-e5c6c4a139d1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "5ed465db-9667-4f4a-8aea-d8e5610d38fc")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "fcde8639-99eb-4ccb-aecf-04ff55834f9e")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "0ffb36ca-4103-49a4-beb2-a5066c602832")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b5aa084a-4a40-4a0c-9aaa-6c06fb0c185e")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "5d82c656-4397-4d10-bbfd-1ff3c20aa0bc")
+		(at 193.221092 183.23589)
+		(property "Reference" "SW44"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "a4db099f-b140-4197-8885-e2330ff39556")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "696e8ec3-0312-444a-9390-099b03776c1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4abba1d-a6ac-4b53-861f-a2b1bea453c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c9c077e7-c3ae-4c93-bb68-659fbabe8ae0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/fcd912d1-2481-4f55-9cf0-914e212c09ff")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "343b7287-e651-42bf-b9ce-d8f3321abf65")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "1a28e0d9-5581-4dc2-8b0b-05d4d8b833b1")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "8e2f26c8-8548-40f6-aee9-49f146c7411b")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3eccef35-2637-4f36-8525-9938d1a8781f")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "0fb6de6c-6da2-4510-ad6e-f6ca33f5baf3")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "623874f1-5df9-4838-b2f1-a98ed6602c70")
+		(at 152.739592 164.18589)
+		(property "Reference" "SW30"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "faef34cb-bafd-490b-b424-21e31d5ca1ba")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "5cf03ab1-04e9-41be-a70a-3f2e49628407")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37ab7c5b-b9e3-4f9c-b091-6fc2c81b87f0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "461626fb-a632-46ee-8208-9a72db25cef2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/14be95a4-14eb-4e9b-bad1-1e70f7702067")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "c4a8afb4-78ea-457b-8101-26b17b48d57f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "df0bd050-b1dc-480c-b5b2-d9d60fd79c54")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "e6eabada-5381-4ca2-9359-14a3ec075805")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "0b55f43c-e6b9-4698-81b8-97e3712d4314")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "8218b1d6-846d-4285-b822-f393a07caf72")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "6328564b-4522-4c1b-bb23-fb03f19a7921")
+		(at 352.765092 126.08589)
+		(property "Reference" "SW14"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "107db6a7-19b6-472e-81e2-4bbb539e7730")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "13aa47be-c07a-4a41-bead-696e611218bc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e4f2713d-0d7c-459d-a90b-bc4040d74d49")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1f40072-7e97-4c08-9c5c-2870af061318")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4e402b0a-be82-4c17-8787-b76a53daae19")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "298e3e48-3cb5-4f82-9772-ed03d4543443")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "f2163c94-f88f-4641-a824-45cfeff8d995")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "d25089dd-03db-453b-91f0-b3b46ce654b3")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "30bef35d-d8e4-4463-8fb6-63c1b5c76f1a")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3117b299-68c9-4e71-b79f-158fbb778bfc")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "66e091f7-7f4b-45d4-88cf-b104861521ca")
+		(at 195.602092 126.08589)
+		(property "Reference" "SW6"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "a1e9ef65-529b-4163-a15c-bb7efe951c10")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f914df8c-d342-4555-8880-a93d3d4e1101")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b26936f2-f2b6-4987-8b78-59289135bc69")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3d3a770a-c95c-43d1-b8ce-916715639265")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/2a4e73e7-8c7a-4e6d-bdcf-f5f33359821a")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "fb4f3d9f-cf30-4fdd-8130-90cb264a70ce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "39ee55d5-f665-487b-bf4b-826b1a0a74c5")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "d0978fcc-e755-4f33-835e-9eb459d6751b")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "eb6c1bab-d181-4364-906b-c1a6987ef1a8")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "4aed082a-7c31-42bf-8a2f-49900442c001")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "6717fb2e-e8f5-4a26-afc7-3a4cd18292ff")
+		(at 286.089592 164.18589)
+		(property "Reference" "SW37"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "1f845bae-54f8-4faf-b08e-a235f9341501")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "20ea5cdd-9ee9-4dd4-a677-604e7a180ab5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a86a8b1-4d36-40b5-8366-97ceae89b92c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a56f1f50-1c9a-4081-a674-10bd545b51a7")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/a7141ac6-b9b9-4725-8124-64bfcffbf3ae")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "cfb2e3a0-e897-46f9-ad28-ea0425085477")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "68f859cf-bf08-4b83-aeb6-50b52897ca57")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "05b7cc46-f644-493e-a931-310a4e3ad130")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "85381f79-b471-428c-bb98-3750cac148a8")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "685b04d3-c727-4ef6-b6d8-610bf5904ee5")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "70badcae-f91e-48f0-a194-9050e6416deb")
+		(at 97.971092 145.13589)
+		(property "Reference" "SW15"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "bea8adc1-7381-42fd-bb48-58fc0ea9d084")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "5de94bbb-f323-4416-95db-c49a1c02ba81")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be288b34-3b65-44ff-b523-3bb1f328d345")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cb006f34-a8c6-4402-9a6f-e8dc812a6798")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/158b827b-20db-46a0-a47b-a28d51250a32")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "abef3225-7346-4dbe-b893-f255a0a72a3e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c975b84f-1416-4f5e-b9e2-5312b1874d31")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "a2f03277-8503-46f4-972d-dbc962420b4f")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "57a1a29e-1c98-48b3-9708-0c8022a08e9d")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "1be317e8-cc03-44a9-8711-31a9fd5333a1")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "75c0bc6f-157b-4264-95ab-e90c50bf5e0d")
+		(at 224.177592 183.23589)
+		(property "Reference" "SW45"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "2ed54e66-56a7-4848-bab0-b86cd40142f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "8e5431e1-bb3d-4870-82a6-324b124f4138")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "414b0cd8-00e8-4764-a8ef-e190c997e35c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24332b8b-4b19-42d7-8028-fc9df654eb64")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/5b84cdc6-87f6-4220-a264-0c1bda7b6118")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "79f0a198-7013-4656-8d08-6166ff1164fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "bbaf2bba-3feb-4538-ba4f-90aed175a970")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "aa378e84-a087-4cb5-b849-c81d0e1b239c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "da398784-36fa-47f9-9138-bff0434a592e")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "2a91b720-6c50-4efb-97ca-61fffb74398d")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "78f2fc08-8e89-4b5e-8141-6329a1e764e2")
+		(at 209.889592 164.18589)
+		(property "Reference" "SW33"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "c47214d3-c771-4f1f-a73f-ad1a0ec23474")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f13c6b1a-319c-474a-a8c2-74ed4c7ec010")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e111db30-7dcb-426d-b1c2-33b5e341922d")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82d44cab-07b3-49e7-92dc-7c035aab323b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/0b61be1c-123d-472a-a68e-28b994613981")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "d16a18dc-4250-4c0f-9279-7265c5d754c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "e0b68716-9b3d-48bb-acf3-d1cbef261c0d")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "075e3ace-3fff-40a3-a24c-cdce01d95504")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "91e8d390-2515-43a5-a518-f0ca1896f6b8")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c1ddeb84-73af-4140-ade4-c1c75f2cbea6")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "84880598-e602-4c59-9661-cce4440d9601")
+		(at 119.402092 126.08589)
+		(property "Reference" "SW2"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "24d403b7-292a-41f8-9fb5-e11c0107edde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "2b4cff09-d074-4aec-964f-f97f4687be65")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3bf4a9ba-efc5-45ee-a653-8cd5a438e8c3")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5360fcf6-e1f7-4cf7-bc4c-b51c30de0bb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c6290014-3c4c-4813-a2a4-8f2ee48de8f4")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "7112d9d9-f7b5-4cd1-8841-704efd7cdb67")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "71477d2b-addb-44ea-9274-8d1833f15960")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "cc1cb2bf-5e08-408d-b3f0-2e31539e1715")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b4b71330-8afa-41c2-9eca-73a37be316f4")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "cd33dc98-c653-4a1d-8c83-18a84ee2af46")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "92582395-573d-4f39-a379-5b18f6efc913")
+		(at 228.939592 164.18589)
+		(property "Reference" "SW34"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "4e15ec5e-86d6-43a4-aac0-de54a049af66")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "99898068-5021-47ce-949d-6bfd74035819")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b9eda47f-44aa-458e-9bca-e87091cc76a8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e9c3b89-d685-434d-b722-add381924d86")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/5f7b9600-981b-4872-98d6-a8b733f98fad")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "bae0d4fd-c974-403b-8764-1ac5f6106198")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3a5ac33f-666d-4633-ab0c-b7bd77e3a6cf")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "45ce1423-1b5f-480a-a1fd-c66768bd71dc")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "73957007-c57a-4967-93cb-a8844559830b")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "defdb801-3b8d-4041-82e7-1d61dbc1155a")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "941c816e-de25-47ef-b182-f2cb54775b5f")
+		(at 355.145591 183.23589)
+		(property "Reference" "SW50"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "eb2a3e5c-b247-4b36-a437-285401ed4138")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "b3ef8d49-00b1-4481-b046-a37799428da1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1e522ba-6668-4376-a022-e5b3c0bc028f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "674aa07e-26fb-4a7a-8a10-12eadf8cfeb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/2698d3f7-9b1b-4df2-a2b7-97d04620b547")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "80c1f427-ac23-4555-b01f-d9c48c37bbc0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b084b741-9c9a-41ab-a9c6-9f132e51299c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "7d763653-ca8b-419c-94f8-8d9464004050")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "aeb5533d-7ea6-412e-84b9-0dcca742aebe")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "cdfa3de4-f1ed-40e5-b857-ac03534ad568")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "961dbe7a-cb99-4dc3-aaeb-57343291c821")
+		(at 247.989592 164.18589)
+		(property "Reference" "SW35"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "d19f7bfd-36a6-41ad-85d0-3ebe3336b870")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "db3180ab-9a2b-48aa-801d-16232eba5ce9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c1517bc2-a18b-4c4c-b85f-f1f1f3c0b336")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f4c4d6d6-5ecb-4d0e-8f2c-a980f102aaa5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/ec3e5fa8-a0de-4c09-b6b1-84e53309a452")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "adbc6af4-92c9-4b90-9807-c6e492ee5c92")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "0c68fa9f-e08f-410d-89c7-ca6580020c6d")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "225ecf2f-9be0-463c-a48c-cc15452b2444")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c97d1037-f0ea-4fab-8953-3c83bdd3126c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "23364060-bd87-4421-bf3d-82290b790454")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "986a88eb-76ab-4ea3-ae84-f6339f7a2557")
+		(at 117.020592 183.23589)
+		(property "Reference" "SW41"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "0d928fa5-89ba-46b6-a8c9-360a6277fe55")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "ad9e0789-7c82-45a8-818c-b15d001a7dc7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "47ed9495-54bf-4920-b695-d9bc13637ee2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2ad07460-0851-41bd-af20-3eaf79ecc526")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/a00e9114-88b9-48e2-b2cb-bee225409990")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "9f689447-31e0-4ac4-89ee-812757836a1a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "20a97b25-67b0-462a-8ab7-85b1370a3460")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "61903042-773f-475b-b849-0ae1be2b96e7")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b3e48bcd-b3ec-4edc-905e-734cd70a21aa")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "288486b8-711d-40a3-8cd8-ef5b1410d88d")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "a63c5a9e-0bd9-44be-a239-deb7aa08258d")
+		(at 133.689592 164.18589)
+		(property "Reference" "SW29"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "968bc866-2997-4f78-a0ea-d4ed44f87754")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "372afb4c-7a43-4c24-bb13-cef0b9d7fa99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c2d11e4d-0f6d-4616-bd53-45e6d6f81a52")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "553a74dd-ee73-4901-8ffd-e980f2c4b8cc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/c7227c5f-b8ad-4fcd-9293-4ac3c97ecd5c")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "da985fda-2c6f-4b97-99a9-a2f5a5d11373")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "bca670a6-cbbb-4297-9dda-289b1c6b9db0")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b5a415fb-dbc3-49a3-bc52-677f1740b303")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "21549b54-a6aa-4e82-b4e6-5febaf1c6e5e")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "98110bb1-8b5a-47ec-9d03-b98c0087f7fd")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "a890b733-b986-488b-9e37-b26143ed166d")
+		(at 233.702092 126.08589)
+		(property "Reference" "SW8"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "c27cda33-8be1-452b-a39b-42af1762e9f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "3971c3a2-923c-4b4c-8841-48e00408edce")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e8806dbb-facd-4873-8dcf-1588452d196c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ec36514a-5626-47fd-b1d8-68270ecf5c53")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/d60dfcb2-5962-482a-a68a-80be7536a1f9")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "eb4ddd49-8ef6-4612-81a4-80540f428315")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "5e1455d3-d476-4f69-8737-0235472f62d8")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "d4d9ca8d-ead0-4595-b250-13777a66309c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3f1809cd-fead-4ccc-bb25-c005dc2b7b37")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "d8187b2a-603c-451c-bd3a-1f10ab677b9f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "acd6bbc7-9335-4afd-a965-f78b868a9442")
+		(at 93.208092 183.23589)
+		(property "Reference" "SW40"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "78c8fc75-00fc-44b6-a7dc-a9818689ac1f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "5ab3fc57-15c6-4c2c-9ed5-167a12bb1dc8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c3fd901-c309-45f3-b296-edf2b11d2049")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5659498b-0dc3-4f13-82f6-6f46fa679eda")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/0617d5b9-dca8-435d-afd1-269776e8fd95")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "07ab8b7f-098d-48e4-b4e8-5610ff920573")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "30f437b2-2c31-4ed1-b9f0-c6aa1db6cdde")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "741f667b-a9da-4505-8385-1370d0bfe6f7")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "cc88bc69-6ff9-4630-ac5c-a6cb1ebd4e0b")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "1b4dc2f0-a294-4415-b491-539295315682")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "ae50dee6-3878-4772-acc5-2c0a0d247a37")
+		(at 295.614592 145.13589)
+		(property "Reference" "SW25"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "e75422b2-13f0-4d27-9314-e82395bd5561")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "6b18d2b4-b6a3-4cb5-8048-3ab2c3247b05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66c0bcf5-6bbb-4bbc-9e74-5d7ec07b70b5")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "99d74746-99b6-4255-b5bc-afdc232eb835")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/4a9d5c55-d4a0-4f45-84fb-5a6e4d15b558")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "5251a32e-2cea-4bda-a93b-6bbe30a97b9d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "29b52c8d-2844-41ef-acb5-5442eb4bba7b")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c49ca53b-fe4e-4347-9d46-7fb713977c99")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "fc404f45-7b41-4a79-a10b-5951cbdd1e6f")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "13571c67-b566-4e45-9048-cb166a5c3b09")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "b7328ee7-5f7e-45b6-87f7-cda6cd943a7e")
+		(at 252.752092 126.08589)
+		(property "Reference" "SW9"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "eb633355-a93d-485d-8238-138cab3a3dd0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f9d89d77-e24c-4a86-ab66-de632cfe7c99")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f46798e-8fc6-4b40-b946-de4a1998dedc")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "759803c4-da06-44ec-a967-090cc1c13a66")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/7c7882b4-a2de-468a-9543-a073252b7626")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "05124bf1-d9ee-48c8-918e-d635e4328530")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "8fe36197-491b-4619-a231-3f1cfaff0059")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "2396cb42-9f7a-4b7e-b157-0c9ac7c71dd3")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "5ab7da35-46a7-4882-beb4-f985cf713a5a")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "4abb5b46-e796-40e8-93d9-28afdf058f9e")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "bd35b468-9228-407c-a56b-c37df81422e4")
+		(at 171.789592 164.18589)
+		(property "Reference" "SW31"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "ad1fb7b7-e70b-4f29-b727-7eacfe691a25")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "d9e35d61-edf1-4fd0-8c64-a3f1a2dd9b8a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "762d6871-321a-48da-9189-9bf026b6f8d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "944c2688-15f5-4dd2-941d-4db917f05065")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/fe93e3a2-b3e6-4b1a-9056-924704195825")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "6ff9746d-6cc0-4825-9b49-c51c0a6e22fd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "ac7628fe-50b6-4ab6-a4d9-873ee72fb235")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "392fe82b-90a8-4812-b334-421e92cf0cc6")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "e8bf2fba-5f73-4062-aeea-64fcf4e43670")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "1b9a3c35-6d5f-415a-8673-02da7ec5940e")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "bd60997d-4bcf-42d1-9078-6ebbaba722a9")
+		(at 283.708092 183.23589)
+		(property "Reference" "SW47"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "886302ba-ecef-418c-9985-1c7208fa5fde")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "f3b19eeb-6e1e-4868-ac95-11a710c6084e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43bdf36b-9539-417b-af99-06bfc8f03154")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "51a5f1a7-d383-4a59-a57c-55ff4fb241dd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/2d073f8b-8d25-40af-9639-b1fe108b19c9")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "9932eb2a-61ff-4868-8da9-59261a2b2e74")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "a95c5a0f-346b-44a3-9f56-d20538969dca")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "7ed2d3d4-27bc-431c-9669-155d775f1f14")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "78a114e8-64f2-42c6-81a8-da6e2882131c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "f6c8d1a5-12dc-4cf6-a823-20487cea7c4f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "c60a4fe7-d865-4e70-82aa-d580eaf38120")
+		(at 314.664592 145.13589)
+		(property "Reference" "SW26"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "38061362-4f2b-44c5-bb89-780c55d9da24")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "7181107e-71d1-40d5-b043-fd5178a4b83d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0b8d9534-56e8-47b5-bb73-ea5b06ac0d26")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0c4523fe-3e01-4352-adaa-26e6df454511")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/1bf25e90-cca9-4f38-8090-2ff978cca9c2")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "444f348f-7ec6-4f5b-981f-e5ce3340e67b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "0ee3ad20-594b-405d-8830-09bb5bcc8162")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "7974c278-6d3f-4ac8-a2bf-892794538c95")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "801ca4ff-382e-4a67-a5bc-f1096f4ade9c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "ac3fc783-3f13-4e91-826c-9b38209959a9")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "d6a3fb65-1629-4472-92e7-8422c8996460")
+		(at 290.852092 126.08589)
+		(property "Reference" "SW11"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "21e6d3aa-1b34-4a8e-9057-9b525a891536")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "8b3ddfe9-4288-4551-85df-db2b7eebf4f7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f18f17a-4a17-43c0-bfa2-758ef01a494a")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "247b5867-60fd-44ab-a727-d7f06d32aefa")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/f7a78788-81e1-4dbf-9487-6ab4726578ef")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "85b42409-09cb-454d-ac42-285a09ce5488")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "5c5b40e5-00f0-4709-b6fa-f0bf03ec13b5")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3947de78-d7c9-4aab-ab5e-912307250388")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "5f99c295-6016-4657-9391-24d53df26bf6")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "df34a10f-4d70-4ca5-80d6-d904c1cee04d")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "e0ede51e-997f-47ba-afb5-f7ac8edef195")
+		(at 309.902092 126.08589)
+		(property "Reference" "SW12"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "2387d9e1-f52a-4219-a9d7-c2473f1ec5fc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "93240d0b-ae86-43a2-8d35-6c81e9f1e69a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b912743a-f805-4b7d-a7b1-1ae9981b63ce")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a773c352-b149-4ee0-aaa0-4e580e8cf8ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/8cabffc0-db40-4ac4-8141-348e2f2dd7f8")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "a25ce411-cfdb-494a-b8f6-d73d29fb17c4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "80e16708-d42c-4486-ae32-e5a2d9065fd7")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "683d98a6-cabe-4c4d-9b69-0aa2a78269cf")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "94955b14-76eb-437f-9464-226bcf586fd7")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "0496ced5-3fb5-463d-967d-6b9ea2f1386a")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "e2194ff5-29e0-41f1-83a9-b360e556561a")
+		(at 95.590092 126.08589)
+		(property "Reference" "SW1"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "e6c99885-480f-4be2-98ed-5c623257e905")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "b62440b2-433c-4b50-8347-0617e83b6005")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a66ebfb2-da29-4180-9acf-b761e869b0fd")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1ca788c-967a-496c-89ab-8800e403b55f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/642545d5-86e8-4ff6-88fc-8f33b3b33954")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "a2ebf447-10e9-44b0-85e3-b54c06adf291")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "cea2960e-20e2-4d8a-ad8d-d9d8d2054ee2")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "2a811a82-9f78-4d6d-bd75-ef9e58fc6a3e")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "798963b7-171f-425e-a514-97b1a5a7f6a7")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "c3b67908-ad55-430b-adf9-efb1ba5a0537")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "ef51f15e-3bf7-42ae-8fca-aae596ec8f6e")
+		(at 276.564592 145.13589)
+		(property "Reference" "SW24"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "e9e6c193-04e0-4fce-ac0a-6aedad6cea0c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "2b5d0805-05c7-4fcb-b3c0-88b4f5ca7246")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "968bc774-1fea-4113-bd7c-8e29dc39233e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1fd0ca62-ca89-4713-a257-85c0b45ed129")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/d962d04b-6159-4458-a595-058bf7704a68")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "6184a1b3-b207-4e34-bfea-9ca1fbd086bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "8ca6756b-7f1a-40bd-88cb-93034dc15806")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "4ee10c22-7ebf-4e22-850f-9dd4c377d200")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "eb9b743e-3133-45d9-ae4f-ad3be9448d4c")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "870a0ed8-048e-4c5d-a803-cd04445b5a93")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "f040a0f7-1288-41e2-bd78-d6d74d0482a7")
+		(at 143.214592 145.13589)
+		(property "Reference" "SW17"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "c4d657d9-9c82-46d0-95f0-7c72115b448e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "e05b820b-395f-4f13-adc2-d54b070ac643")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e923ef96-e23e-4803-9576-a7abcd285c4b")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d45ae61d-cdd6-4695-aecf-62b03f0840f4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/f6b789d0-569c-46ce-a3e1-988d1be29803")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "58b7dc4c-fe9c-47f7-bb1e-56a192f49805")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "3363e2f5-51ca-4271-a68c-7babe72b55d5")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "b3afa1f9-4480-48fe-81ed-6d2f3ebdce50")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "e099245e-f43c-404f-b6e6-19660d1a6982")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "290241ff-3842-4eea-81d5-33afa1e53b0f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "f2da1e7f-ca80-427d-ac49-8b659bebbfa3")
+		(at 176.552092 126.08589)
+		(property "Reference" "SW5"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "e70ebf80-3171-4a89-b14f-97ba5cc590ad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "981e677d-5801-4122-b1a2-5f0c2e4fb2a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7c2fe60d-a8ea-4de2-8d68-8301ae40faf2")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1526bb7-6bcb-4caf-9588-a570864cfb45")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/642ffc86-14d2-4f4a-bb62-894fd6390e0a")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "2f95dc1c-d6a4-492a-a37e-2bf5a0a663a1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "6bb364b5-342e-47a6-ac00-21dbb4339583")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "ba9c3b58-3a74-44e9-b34f-4cc723497f94")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "d8888b35-caef-47ba-a21f-5a013b19aef7")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "291975cb-93c4-4689-973b-884e0a9debd8")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "fd1f9e8f-126f-461e-a6b9-289454893c2d")
+		(at 255.133592 183.23589)
+		(property "Reference" "SW46"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "3111dd72-4c8a-4342-b90c-9bf181324e57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "23f19d1c-29c1-43b2-a481-7a844814283c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa780e42-0ca6-4bd9-ac1f-f5f1c1e3174c")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7bb048c9-4fec-4a87-b720-6e1b8614736e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/b19d880c-19a9-462a-9704-43c69fe8d004")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "57ceeff5-1e51-4865-a5b1-91d998c31d56")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "68226c4f-dcfa-49a6-aa85-a478d7c92067")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "7345bc7f-b47a-4b39-a2dc-67d5ead25c44")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "370a5257-a90a-4a81-8447-89027dd1851d")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "958bea33-c145-4d7c-b0da-3be478e1004f")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd:keyswitch_hole"
+		(layer "F.Cu")
+		(uuid "fd820ebf-c62d-4779-8634-081a1d633f71")
+		(at 267.039592 164.18589)
+		(property "Reference" "SW36"
+			(at 0 -0.5 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "cfa8c05e-0713-4b65-ba5c-91fcd0f8b7c8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.1)
+				)
+			)
+		)
+		(property "Value" "SW_Push"
+			(at 0 1 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "22d044eb-9d33-48c1-a612-569d021455c0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3449bd03-0f82-4a82-b922-095b870b246f")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 0)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e1328489-607a-4d71-896e-b096494246b0")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(path "/d76df324-bbed-4f6e-b382-f5ad13bfbe40")
+		(sheetname "/")
+		(sheetfile "Default50_SWITCH2.kicad_sch")
+		(attr through_hole)
+		(fp_text user "${REFERENCE}"
+			(at 0 2.5 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(uuid "aa6bce9d-bad4-4fc6-af5c-7464183539c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(pad "" np_thru_hole roundrect
+			(at -6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "a02bee0b-bac4-418d-a035-788760f785dd")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 -6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "7e2cfc33-748b-47ca-a5e9-0f95ac806f20")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 0 6.5)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "fcf17518-e784-4522-a64a-e13ed4e73ffa")
+		)
+		(pad "" np_thru_hole roundrect
+			(at 6.5 0 90)
+			(size 15 2)
+			(drill oval 14 1)
+			(layers "*.Cu" "*.Mask")
+			(roundrect_rratio 0.5)
+			(uuid "239bef48-25c4-4e57-94c8-d6df4d6b0201")
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_2.25u"
+		(layer "B.Cu")
+		(uuid "031a33f2-ed06-4581-86dd-b81d02494553")
+		(at 340.858592 164.18589 180)
+		(property "Reference" "SW65"
+			(at 7 -8.1 0)
+			(layer "Edge.Cuts")
+			(hide yes)
+			(uuid "3895a395-dac3-4f31-b3ba-720de5d1d5f6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Enter"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "792195c0-961a-45f8-ada4-70c4667a5200")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "557c216a-efc0-4718-98ab-9580535cda41")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a7045e3-1c36-4a1d-897d-ffc689818f5e")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Parts #" ""
+			(at 719.1375 190.65 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "b28bffc9-ccb9-4403-ae25-6a375614d928")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(attr through_hole)
+		(fp_line
+			(start 15.4 6)
+			(end 8.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "57c0332f-559e-461a-bc59-c51cce73f866")
+		)
+		(fp_line
+			(start 15.4 -8.8)
+			(end 15.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "e4187574-b345-4d51-bef1-145db6314a19")
+		)
+		(fp_line
+			(start 8.4 6)
+			(end 8.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "75a86a0f-2c6b-4ac1-bc59-25ae148998ce")
+		)
+		(fp_line
+			(start 8.4 -8.8)
+			(end 15.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3fd7762d-97d1-493b-a085-dc2409ce5595")
+		)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "24579aaf-17a2-48c9-967d-cc1f267bfe3d")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "bca34bad-79c2-4114-a195-f0dab3cbfe39")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "613ac8be-ff0c-4008-88df-02814eba7d04")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a12d6c4e-85fc-4e6c-a17a-c4863d0382e4")
+		)
+		(fp_line
+			(start -8.4 6)
+			(end -8.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "6a0b0c27-f267-4e40-8e57-e3bc2f97e4da")
+		)
+		(fp_line
+			(start -8.4 -8.8)
+			(end -15.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a28314cb-ac58-4a72-9053-259942759923")
+		)
+		(fp_line
+			(start -15.4 6)
+			(end -8.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "34069b03-8cce-46ae-95dc-21aae2efa9d8")
+		)
+		(fp_line
+			(start -15.4 -8.8)
+			(end -15.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ae61c76c-4bd3-4560-beb1-e185f7ffa8b7")
+		)
+		(fp_line
+			(start 21.43125 9.525)
+			(end -21.43125 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "802f4640-35d3-40da-821e-3372f369d77e")
+		)
+		(fp_line
+			(start 21.43125 -9.525)
+			(end 21.43125 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "773c7746-2ece-4cb1-a3fd-6a02ef81be14")
+		)
+		(fp_line
+			(start -21.43125 9.525)
+			(end -21.43125 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "cc5e1745-2c2b-4820-8d91-989a50c04a9a")
+		)
+		(fp_line
+			(start -21.43125 -9.525)
+			(end 21.43125 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "0433c49c-199b-461d-988a-6c56bb2bf487")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0.5 4.5 0)
+			(layer "B.Fab")
+			(uuid "4cc8dd27-fbf7-423f-adbd-7847863eff50")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_2.25u"
+		(layer "B.Cu")
+		(uuid "556a9126-8b3e-4295-8093-dc20499aae98")
+		(at 102.807692 164.18589 180)
+		(property "Reference" "SW65"
+			(at 7 -8.1 0)
+			(layer "Edge.Cuts")
+			(hide yes)
+			(uuid "3c5aa480-14ea-438e-b12b-1db92e8a6325")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Enter"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "a98a646e-e7b9-45a6-ae89-98b1fe436e3b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "be821890-68b1-4184-b499-49f5ed2fcdf4")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1418e1d9-8c1c-4a96-9662-ffb2a57066d8")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Parts #" ""
+			(at 719.1375 190.65 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "40aee70f-9507-4b84-a173-21fe81dc0c27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(attr through_hole)
+		(fp_line
+			(start 15.4 6)
+			(end 8.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "63d89f7f-09fb-4637-beb5-49e0e11f77f2")
+		)
+		(fp_line
+			(start 15.4 -8.8)
+			(end 15.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "375516c7-af80-4a91-b49c-e8fb6bb97787")
+		)
+		(fp_line
+			(start 8.4 6)
+			(end 8.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "000edcf8-cffc-48c4-948d-7d6a73c1f11d")
+		)
+		(fp_line
+			(start 8.4 -8.8)
+			(end 15.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "648399ca-6a8a-4a37-860b-0e1ea40a021d")
+		)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "29adaa29-fea8-49a0-b2c4-626eaec23296")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d10e6d9f-9ccf-49c1-a886-5d383f344237")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f3ed9324-c176-4b28-bbd7-a3efad31d510")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "fd341d82-c70c-4891-924b-2886ce5fb9f7")
+		)
+		(fp_line
+			(start -8.4 6)
+			(end -8.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "1a9f335b-897d-4c66-877b-ad28535f7691")
+		)
+		(fp_line
+			(start -8.4 -8.8)
+			(end -15.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "071f85b5-2254-4793-ab41-bbcd151f637c")
+		)
+		(fp_line
+			(start -15.4 6)
+			(end -8.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "ec113999-328d-4eb8-ad2d-059cee73e99e")
+		)
+		(fp_line
+			(start -15.4 -8.8)
+			(end -15.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "8c84d0b1-9da9-4693-b959-b2862c422cc3")
+		)
+		(fp_line
+			(start 21.43125 9.525)
+			(end -21.43125 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f6af552a-1eeb-4c90-a194-9b4387c9db1d")
+		)
+		(fp_line
+			(start 21.43125 -9.525)
+			(end 21.43125 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f5b4cd4c-47fc-496e-b1da-33a812a3db33")
+		)
+		(fp_line
+			(start -21.43125 9.525)
+			(end -21.43125 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "294521f5-8e52-4bff-a872-4400ed106d3c")
+		)
+		(fp_line
+			(start -21.43125 -9.525)
+			(end 21.43125 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "32926ba2-f79e-4e50-98a5-b009a089678e")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0.5 4.5 0)
+			(layer "B.Fab")
+			(uuid "29121393-296b-4f1a-a57e-61c33b05b62b")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(footprint "kbd_SW_Hole:SW_Hole_2.25u"
+		(layer "B.Cu")
+		(uuid "6a40d0ac-94c7-4390-a82f-5a38394c735a")
+		(at 345.695192 145.13589 180)
+		(property "Reference" "SW65"
+			(at 7 -8.1 0)
+			(layer "Edge.Cuts")
+			(hide yes)
+			(uuid "f5c21329-dfbf-4090-897c-06c8d6ca7537")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Value" "Enter"
+			(at -7.4 8.1 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "01f84ff8-6a6d-405c-9f22-49b1cde77eb5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0dbd1ca3-18ee-45f8-9f1e-c26a84aa7ae9")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "Description" "Push button switch, generic, two pins"
+			(at 0 0 180)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c837fb8-5d18-4abc-badb-58671cff0392")
+			(effects
+				(font
+					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "LCSC Parts #" ""
+			(at 719.1375 190.65 0)
+			(layer "B.Fab")
+			(hide yes)
+			(uuid "1eb8114e-b83b-4fb8-99a6-7b5eed9d1b7c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+				(justify mirror)
+			)
+		)
+		(attr through_hole)
+		(fp_line
+			(start 15.4 6)
+			(end 8.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "b3346d1c-2a00-441f-ae9c-58e9d6fb2157")
+		)
+		(fp_line
+			(start 15.4 -8.8)
+			(end 15.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "5e19ea5b-b6f9-4c24-9d3a-fe1ec14d6e4a")
+		)
+		(fp_line
+			(start 8.4 6)
+			(end 8.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "34c67112-6f0d-45a6-9a96-ec6e7f0967f1")
+		)
+		(fp_line
+			(start 8.4 -8.8)
+			(end 15.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "783d06c0-4dd0-4201-87c6-baac5a2bbc01")
+		)
+		(fp_line
+			(start 7.05 7.05)
+			(end 7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "50992a0e-688b-4b88-b819-b8ca933ad6f1")
+		)
+		(fp_line
+			(start 7.05 -7.05)
+			(end -7.05 -7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "3e7b69ed-e01d-4358-b9b6-1d2ffd22c8c3")
+		)
+		(fp_line
+			(start -7.05 7.05)
+			(end 7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "9124b747-553c-4b2f-bd7d-12cd27ca5e74")
+		)
+		(fp_line
+			(start -7.05 -7.05)
+			(end -7.05 7.05)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "1b0dbdcc-ca5e-49bd-867f-c2257a408628")
+		)
+		(fp_line
+			(start -8.4 6)
+			(end -8.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "a2b34965-d898-446d-af99-e39dca299a02")
+		)
+		(fp_line
+			(start -8.4 -8.8)
+			(end -15.4 -8.8)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "c3720b2f-95a5-458a-8929-f55962a4ac6a")
+		)
+		(fp_line
+			(start -15.4 6)
+			(end -8.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "d8e61bf3-cf32-4dd9-aeea-d60c37923aee")
+		)
+		(fp_line
+			(start -15.4 -8.8)
+			(end -15.4 6)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "Edge.Cuts")
+			(uuid "f4d8bd69-f099-4e72-a056-08498079e9bb")
+		)
+		(fp_line
+			(start 21.43125 9.525)
+			(end -21.43125 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8dd9844b-00b4-4b5c-bf3c-51f023442d2e")
+		)
+		(fp_line
+			(start 21.43125 -9.525)
+			(end 21.43125 9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "8b1bd961-5287-45a6-a672-e2e21ea47139")
+		)
+		(fp_line
+			(start -21.43125 9.525)
+			(end -21.43125 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "3adfccfd-dfa8-48ba-98c7-b134cc919b1f")
+		)
+		(fp_line
+			(start -21.43125 -9.525)
+			(end 21.43125 -9.525)
+			(stroke
+				(width 0.15)
+				(type solid)
+			)
+			(layer "B.Fab")
+			(uuid "f51f2f82-9845-4538-8b21-e882f8cbf7aa")
+		)
+		(fp_text user "${REFERENCE}"
+			(at 0.5 4.5 0)
+			(layer "B.Fab")
+			(uuid "4195bc35-75a4-4f84-9596-af234444d86f")
+			(effects
+				(font
+					(size 0.8 0.8)
+					(thickness 0.12)
+				)
+				(justify mirror)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(gr_poly
+		(pts
+			(xy 145.453099 133.06589) (xy 131.453099 133.06589) (xy 131.453099 119.064891) (xy 145.453099 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "08024ecc-992f-4e37-852a-7528f7b836d4")
+	)
+	(gr_poly
+		(pts
+			(xy 188.315098 152.115891) (xy 174.315098 152.115891) (xy 174.315098 138.115891) (xy 188.315098 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "1563b613-5ba2-4cd2-8a0f-5a5a739fab43")
+	)
+	(gr_poly
+		(pts
+			(xy 302.615102 152.115891) (xy 288.615102 152.115891) (xy 288.615102 138.115891) (xy 302.615102 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "180670a7-c7e4-4573-9eb2-07bb54a117a6")
+	)
+	(gr_circle
+		(center 77.802098 196.241894)
+		(end 79.302098 196.241894)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "19f67045-704e-4ca7-b78c-6d85eb09a7f1")
+	)
+	(gr_poly
+		(pts
+			(xy 338.334111 190.215894) (xy 324.334096 190.215894) (xy 324.334096 176.215894) (xy 338.334111 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "24023695-dbfe-40ef-a9fa-1ea37bc9557e")
+	)
+	(gr_poly
+		(pts
+			(xy 183.553097 133.06589) (xy 169.553097 133.06589) (xy 169.553097 119.064891) (xy 183.553097 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "24d0e3a3-1b36-44d8-ab91-b7e75ec82637")
+	)
+	(gr_poly
+		(pts
+			(xy 131.165097 152.115891) (xy 117.165097 152.115891) (xy 117.165097 138.115891) (xy 131.165097 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "27cf5cd2-4f69-42d7-a8b7-05a1eac1bd1c")
+	)
+	(gr_poly
+		(pts
+			(xy 164.503094 133.06589) (xy 150.503094 133.06589) (xy 150.503094 119.064891) (xy 164.503094 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "2992defc-a59b-48a4-96e8-e8d21a7f9348")
+	)
+	(gr_circle
+		(center 370.554112 113.040891)
+		(end 372.054112 113.040891)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "358a02fc-cf85-45b8-9a9e-0cfbccb2fca1")
+	)
+	(gr_poly
+		(pts
+			(xy 283.565098 152.115891) (xy 269.565098 152.115891) (xy 269.565098 138.115891) (xy 283.565098 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "3a461115-ad13-496c-b923-5e75822341e2")
+	)
+	(gr_circle
+		(center 370.554112 196.241894)
+		(end 372.054112 196.241894)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "3fe09a0f-1354-4b29-9fbc-d1960e4452a9")
+	)
+	(gr_poly
+		(pts
+			(xy 126.4031 133.06589) (xy 112.4031 133.06589) (xy 112.4031 119.064891) (xy 126.4031 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "458b3024-08a1-49e0-97fc-d348bf99f782")
+	)
+	(gr_poly
+		(pts
+			(xy 245.465092 152.115891) (xy 231.465092 152.115891) (xy 231.465092 138.115891) (xy 245.465092 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "488c2e32-567c-4c72-ae6c-4191b4ffe176")
+	)
+	(gr_poly
+		(pts
+			(xy 140.690098 171.16589) (xy 126.690098 171.16589) (xy 126.690098 157.16589) (xy 140.690098 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "4b611b72-11a7-4a19-b3ae-686dae36f0fd")
+	)
+	(gr_poly
+		(pts
+			(xy 102.590096 133.06589) (xy 88.590098 133.06589) (xy 88.590098 119.064891) (xy 102.590096 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "4cba35b3-ed5f-4e39-8809-1ce523f32b03")
+	)
+	(gr_poly
+		(pts
+			(xy 278.803105 133.06589) (xy 264.803105 133.06589) (xy 264.803105 119.064891) (xy 278.803105 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "4f682ddb-cefa-42c4-9e50-34f570ee985b")
+	)
+	(gr_poly
+		(pts
+			(xy 159.740102 171.16589) (xy 145.740102 171.16589) (xy 145.740102 157.16589) (xy 159.740102 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "514eebce-823b-4e5f-a4ac-b4c65520c7be")
+	)
+	(gr_poly
+		(pts
+			(xy 312.140095 171.16589) (xy 298.140095 171.16589) (xy 298.140095 157.16589) (xy 312.140095 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "546b1468-f41d-498d-a697-3076fe655c12")
+	)
+	(gr_poly
+		(pts
+			(xy 321.665105 152.115891) (xy 307.665105 152.115891) (xy 307.665105 138.115891) (xy 321.665105 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "58c9b9ff-0a63-4f2f-9fc6-d882b53c6be0")
+	)
+	(gr_poly
+		(pts
+			(xy 200.221104 190.215894) (xy 186.221097 190.215894) (xy 186.221097 176.215894) (xy 200.221104 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "5c425849-3ece-446b-abcd-d8a704801212")
+	)
+	(gr_poly
+		(pts
+			(xy 335.953099 133.06589) (xy 321.953099 133.06589) (xy 321.953099 119.064891) (xy 335.953099 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "68e05feb-9544-4207-85d4-cab04b236ced")
+	)
+	(gr_poly
+		(pts
+			(xy 372.054112 109.540891) (xy 372.210088 109.546891) (xy 372.366093 109.564891) (xy 372.520085 109.595891)
+			(xy 372.672093 109.637891) (xy 372.819096 109.692891) (xy 372.961095 109.757891) (xy 373.098088 109.834891)
+			(xy 373.2291 109.921891) (xy 373.352086 110.019891) (xy 373.468083 110.125891) (xy 373.574101 110.241891)
+			(xy 373.672093 110.364891) (xy 373.759099 110.495891) (xy 373.836095 110.632891) (xy 373.901097 110.774891)
+			(xy 373.95609 110.921891) (xy 373.998112 111.073891) (xy 374.029088 111.227891) (xy 374.047093 111.383891)
+			(xy 374.054112 111.540891) (xy 374.054112 197.741894) (xy 374.047093 197.897893) (xy 374.029088 198.053891)
+			(xy 373.998112 198.20789) (xy 373.95609 198.359891) (xy 373.901097 198.506894) (xy 373.836095 198.648892)
+			(xy 373.759099 198.785893) (xy 373.672093 198.91689) (xy 373.574101 199.039891) (xy 373.468083 199.155888)
+			(xy 373.352086 199.261891) (xy 373.2291 199.359891) (xy 373.098088 199.446889) (xy 372.961095 199.523892)
+			(xy 372.819096 199.588894) (xy 372.672093 199.643887) (xy 372.520085 199.685895) (xy 372.366093 199.716893)
+			(xy 372.210088 199.734891) (xy 372.054112 199.740887) (xy 76.303098 199.741894) (xy 76.146098 199.734891)
+			(xy 75.990098 199.716893) (xy 75.836098 199.685895) (xy 75.684098 199.643887) (xy 75.537098 199.588894)
+			(xy 75.395098 199.523892) (xy 75.258098 199.446889) (xy 75.127098 199.359891) (xy 75.004098 199.261891)
+			(xy 74.888098 199.155888) (xy 74.782098 199.039891) (xy 74.684098 198.91689) (xy 74.597098 198.785893)
+			(xy 74.520098 198.648892) (xy 74.455098 198.506894) (xy 74.400098 198.359891) (xy 74.358098 198.20789)
+			(xy 74.327098 198.053891) (xy 74.309098 197.897893) (xy 74.302098 197.741894) (xy 74.303098 111.540891)
+			(xy 74.309098 111.383891) (xy 74.327098 111.227891) (xy 74.358098 111.073891) (xy 74.400098 110.921891)
+			(xy 74.455098 110.774891) (xy 74.520098 110.632891) (xy 74.597098 110.495891) (xy 74.684098 110.364891)
+			(xy 74.782098 110.241891) (xy 74.888098 110.125891) (xy 75.004098 110.019891) (xy 75.127098 109.921891)
+			(xy 75.258098 109.834891) (xy 75.395098 109.757891) (xy 75.537098 109.692891) (xy 75.684098 109.637891)
+			(xy 75.836098 109.595891) (xy 75.990098 109.564891) (xy 76.146098 109.546891) (xy 76.303098 109.539891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "68fea12e-3f57-45bf-a871-e236c3d01dc2")
+	)
+	(gr_poly
+		(pts
+			(xy 207.365102 152.115891) (xy 193.365102 152.115891) (xy 193.365102 138.115891) (xy 207.365102 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "69e47470-d498-43c8-9348-32b536d29e27")
+	)
+	(gr_poly
+		(pts
+			(xy 104.971097 152.115891) (xy 90.971099 152.115891) (xy 90.971099 138.115891) (xy 104.971097 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "69f67b84-db82-43f9-8f1c-ce48fdac1563")
+	)
+	(gr_poly
+		(pts
+			(xy 293.090092 171.16589) (xy 279.090092 171.16589) (xy 279.090092 157.16589) (xy 293.090092 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "6c03e19b-f86b-4239-8a01-40908f309d4f")
+	)
+	(gr_poly
+		(pts
+			(xy 264.515095 152.115891) (xy 250.515095 152.115891) (xy 250.515095 138.115891) (xy 264.515095 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "6c1ec330-4b72-484c-abd0-8b69adfe60db")
+	)
+	(gr_poly
+		(pts
+			(xy 290.709096 190.215894) (xy 276.709096 190.215894) (xy 276.709096 176.215894) (xy 290.709096 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "749ed29f-5eaf-4f99-bf3d-64a950f38a7b")
+	)
+	(gr_poly
+		(pts
+			(xy 314.521092 190.215894) (xy 300.521092 190.215894) (xy 300.521092 176.215894) (xy 314.521092 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "7be762b0-9803-4d95-9d56-92316af1c871")
+	)
+	(gr_poly
+		(pts
+			(xy 254.990102 171.16589) (xy 240.990102 171.16589) (xy 240.990102 157.16589) (xy 254.990102 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "81d89d07-d273-4075-8d18-04b331d93323")
+	)
+	(gr_poly
+		(pts
+			(xy 235.940098 171.16589) (xy 221.940098 171.16589) (xy 221.940098 157.16589) (xy 235.940098 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "8b0af1fb-56c8-479a-ac96-9c81ea3d95d2")
+	)
+	(gr_poly
+		(pts
+			(xy 147.834096 190.215894) (xy 133.834096 190.215894) (xy 133.834096 176.215894) (xy 147.834096 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "8ff0ec80-411d-4bcb-8ed1-ec6358bce89e")
+	)
+	(gr_poly
+		(pts
+			(xy 274.040105 171.16589) (xy 260.040105 171.16589) (xy 260.040105 157.16589) (xy 274.040105 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "9070626f-4578-44cd-ac45-ace9b1b64fa8")
+	)
+	(gr_poly
+		(pts
+			(xy 221.653096 133.06589) (xy 207.653096 133.06589) (xy 207.653096 119.064891) (xy 221.653096 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "a645340e-55a5-4437-a9b6-58b1f38ea48b")
+	)
+	(gr_poly
+		(pts
+			(xy 197.840092 171.16589) (xy 183.8401 171.16589) (xy 183.8401 157.16589) (xy 197.840092 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "a90610d7-d692-4cb5-a41e-fc98e56c7b59")
+	)
+	(gr_poly
+		(pts
+			(xy 240.703099 133.06589) (xy 226.703099 133.06589) (xy 226.703099 119.064891) (xy 240.703099 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "a9e2156a-77a8-421a-b53c-8a7b543ce5c1")
+	)
+	(gr_poly
+		(pts
+			(xy 171.6461 190.215894) (xy 157.6461 190.215894) (xy 157.6461 176.215894) (xy 171.6461 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "ad6f560c-ba56-416b-b0dc-782d1f6441a1")
+	)
+	(gr_poly
+		(pts
+			(xy 100.209098 190.215894) (xy 86.209098 190.215894) (xy 86.209098 176.215894) (xy 100.209098 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "b2ca1737-b11c-421f-893c-fc3cbb4f680f")
+	)
+	(gr_poly
+		(pts
+			(xy 216.890095 171.16589) (xy 202.890095 171.16589) (xy 202.890095 157.16589) (xy 216.890095 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "b69efe9e-c853-4dd6-bf9f-42c0c0f3408f")
+	)
+	(gr_poly
+		(pts
+			(xy 359.765111 133.06589) (xy 345.765111 133.06589) (xy 345.765111 119.064891) (xy 359.765111 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "ba378232-887e-4de8-9566-87a4585cb004")
+	)
+	(gr_poly
+		(pts
+			(xy 262.134099 190.215894) (xy 248.134099 190.215894) (xy 248.134099 176.215894) (xy 262.134099 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "bab89788-e539-4e09-8d61-2e367a0e663e")
+	)
+	(gr_poly
+		(pts
+			(xy 202.603093 133.06589) (xy 188.603101 133.06589) (xy 188.603101 119.064891) (xy 202.603093 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "bdda2b3d-a8e6-4317-80f1-7e2502749582")
+	)
+	(gr_poly
+		(pts
+			(xy 150.2151 152.115891) (xy 136.2151 152.115891) (xy 136.2151 138.115891) (xy 150.2151 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "c686e77e-f410-4ea6-84fd-1fcd928dd1a1")
+	)
+	(gr_poly
+		(pts
+			(xy 226.415105 152.115891) (xy 212.415105 152.115891) (xy 212.415105 138.115891) (xy 226.415105 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "cb4a1a46-828c-4410-ad12-14d274d999b8")
+	)
+	(gr_poly
+		(pts
+			(xy 297.853093 133.06589) (xy 283.853093 133.06589) (xy 283.853093 119.064891) (xy 297.853093 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "d0f7669d-bb61-4abe-b093-d9a7f452ddfd")
+	)
+	(gr_poly
+		(pts
+			(xy 362.146092 190.215894) (xy 348.146092 190.215894) (xy 348.146092 176.215894) (xy 362.146092 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "d17b60fe-55df-45e0-a396-5abe29e5977e")
+	)
+	(gr_poly
+		(pts
+			(xy 231.178105 190.215894) (xy 217.178105 190.215894) (xy 217.178105 176.215894) (xy 231.178105 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "d7109de7-9b09-401f-be39-f1f9ed1fa4a5")
+	)
+	(gr_poly
+		(pts
+			(xy 178.790097 171.16589) (xy 164.790097 171.16589) (xy 164.790097 157.16589) (xy 178.790097 157.16589)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "e3043918-cc55-4bf0-9ae8-e771cd8798f4")
+	)
+	(gr_poly
+		(pts
+			(xy 316.903096 133.06589) (xy 302.903096 133.06589) (xy 302.903096 119.064891) (xy 316.903096 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "e3f3c0e8-5221-4892-a5a4-72fc04419016")
+	)
+	(gr_circle
+		(center 77.802098 113.040891)
+		(end 79.302098 113.040891)
+		(stroke
+			(width 0.15)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "e479d3f9-cd7e-4c83-b6f8-62f85c2d3d31")
+	)
+	(gr_poly
+		(pts
+			(xy 169.265095 152.115891) (xy 155.265095 152.115891) (xy 155.265095 138.115891) (xy 169.265095 138.115891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "e55128dd-fb14-49f7-92fd-4113c6490f5a")
+	)
+	(gr_poly
+		(pts
+			(xy 259.753102 133.06589) (xy 245.753102 133.06589) (xy 245.753102 119.064891) (xy 259.753102 119.064891)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "efbb6546-3f06-4f13-8972-ef79fe14b2d3")
+	)
+	(gr_poly
+		(pts
+			(xy 124.0211 190.215894) (xy 110.0211 190.215894) (xy 110.0211 176.215894) (xy 124.0211 176.215894)
+		)
+		(stroke
+			(width 0.188976)
+			(type solid)
+		)
+		(fill no)
+		(layer "Edge.Cuts")
+		(uuid "fd0c81cc-522d-4e97-a499-e3fd76961fa9")
+	)
+	(embedded_fonts no)
+)
